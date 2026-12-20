@@ -1,6 +1,7 @@
 const Database = require("better-sqlite3");
 
-const db = new Database("appointments.db");
+const dbPath = process.env.DB_PATH || "appointments.db";
+const db = new Database(dbPath);
 
 db.exec(`
   CREATE TABLE IF NOT EXISTS appointments (
