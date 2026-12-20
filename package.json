@@ -8,7 +8,7 @@
     "dev": "node --env-file=.env --watch server.js"
   },
   "engines": {
-    "node": ">=20"
+    "node": "22.x"
   },
   "keywords": [],
   "type": "commonjs",
