@@ -1,7 +1,6 @@
-const Database = require("better-sqlite3");
+const { DatabaseSync } = require("node:sqlite");
 
-const dbPath = process.env.DB_PATH || "appointments.db";
-const db = new Database(dbPath);
+const db = new DatabaseSync(process.env.DB_PATH || "appointments.db");
 
 db.exec(`
   CREATE TABLE IF NOT EXISTS appointments (
